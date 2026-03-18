@@ -1,0 +1,4 @@
+The data used for this dashboard comes from a generated evaluation dataset containing model scores across different categories (depth, relevance, structure). The dataset was provided as part of the lab and simulates model performance evaluation results.
+In this project, I focused on creating a clear and intuitive dashboard by simplifying complex information into visual insights. I included key metrics such as score distribution and category comparison, while avoiding unnecessary technical details.
+
+I chose a clean layout and added interactivity through filters to improve user experience. If I had more time, I would enhance the design further and add more contextual KPIs.
